@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "ai-symptom-checker-473914",
+  "private_key_id": "655cc39eb662655f477eddfe1b56c5ed0346f852",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCtSgQgv9Zqn4cF\nmnQrs48GBwjj7Zsd/2IFt4YqKxuwSApspeqtD7pMB3BCHaNksFkmegXgU+7u5lAW\nFvkdz9HTlcThv2yi2Z8znUbXeCBfYiKgbXyq0EXNYpCIrqeRL64chsLmNHv191h8\nAKGS09oXqvsfEz3VDIa1oYN6umy9QI3a8fZH1EwGyF/y5+RHJ5oP7gQyig65tkbA\n0NvER3JUfu9GiMGzOW9Y0FFUw32HCuaWG2iWlHLPbbpourxDyVW4zS5y/xUruMYC\nOxqm7r6EaSqVMfBqE3YBBJSmBfKC2CSgHWGS/bPgz6fi0arF2A4h7bTE1ImSsL/t\nP1eu6xrxAgMBAAECggEAEfR92gDWkCSoYlm/GLoZoye+cZNwg5qvBuWdpqfhzhGg\n1uIYH0dmZ7NLm+YjRG8LRbPWAQjhVGqTuL43oLGkTZaSmEtzz6nZ14i/ytqdDBUI\nfnPpu28qFF5WmHr0TNRSZ41FC4I7p+AxkGOmWibOTa5/J5igSv9pw88Q5voDA1bN\nwY7ion3GFoJ6BBExsLSgsJA85pRHj682TDguW8W/O4wjMhSUViNPXy3mUDVKuu3g\nf2tGhJ4N9tkjjEfArIY/nirhCO435xDBVt8d8Xaq29EztvVF3WY1b/B0yOei/NRr\ngXzRKn0I0A5Iod4/7e1v8EehGaEM4pUf/m+4PHiSGQKBgQDf1mSwyOjSg/OvlszL\nSOd7Zk4AY4Ou/3IJZVlXVlLi6vKon4VscHCYke3RxFNM19jdMDD4O/NTw6ijPj26\n72TPSIdxBjBhJfRKXgfrDUBmmGdjn8Ay/N1WZDhnR4ktuj7Wcfic80Zvi5kiy0v+\n0nHU4GLCzf1P3twSVWa/iy4TZQKBgQDGMEJkfVcCmG4p3UarNyCbVBF5Ozw0L48X\n2UC3wmrmQukfCmXiHiKGuNABwZNsQqw5apleNKToMlBgRM9rJHEJPa30BXtWKIog\nnFKFei3Boey4frDMpptCWOKxwcXHPD8KIr8CvdSWAYQUeiFXa9rfJT8d3+ni3/7h\nS8dgu4/+nQKBgQCawqDbmg1ff9v8i0cNRlrF9vX3Tta9J+CwnmInAIhOXCNqcuDN\nGPDAjCTh49u0RYirZaZ1+v1B7QWr2FzV4q7QolUC0ESi5psA0AKpgYAFb1oMh2db\n2XkvQhu9TLiL5TmNCz/ZRFpuxRYb+HOSu+34QSwHhGSf1HZUNrfTt2ckAQKBgHUJ\nnsuVMUL5HWVfpRILNhhEZyU+k+kFhO1CgPODvnlIXj7UdyI3RZBlp4DB/ftazDYD\n+5okYJY20DxppkvRc2dPo2CNtC5HNnrXlev5IPhOVWsGdgYFBX8C2qy6j79+loO3\nzTEjRV1oe8VT8kicCt7oMgPEbWxrdys5Av7fBMQJAoGAfDFTRq+43TTNEiWnvFhd\n66KXyK2uUnBD4wvrvV7LogtKjFlBsCBuJl1dU7WmBV/FgpeQQ+quGqo7GgSRUAXo\nGQpXCciorxL1f0TIBTgMTlvAieIy0BpJa9GwUyJIWk3Vrsn593GvWkHAArq1ds37\nxtknGFlavAnxzvo3QnF8ddY=\n-----END PRIVATE KEY-----\n",
+  "client_email": "symptom-ai-service@ai-symptom-checker-473914.iam.gserviceaccount.com",
+  "client_id": "114361140575832108106",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/symptom-ai-service%40ai-symptom-checker-473914.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
